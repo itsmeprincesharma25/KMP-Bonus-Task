@@ -104,8 +104,4 @@ REPORT.md
 
 Prince Sharma – Bonus Task, DAA Kazak
 
----
 
-## 📎 License
-
-This project is for academic use and demonstration only.
